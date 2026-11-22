@@ -18,7 +18,7 @@ fit.coef, fit.se, sqrt.(fit.variances)  # sigma_mu, sigma_lambda, sigma_nu
 
 ## Vignette
 
-[WALHUS, AMEMIYA, Swamy-Arora and nested error components](vignette/ErrorComponents.pdf)
+[WALHUS, AMEMIYA, Swamy-Arora and nested error components](vignette/ErrorComponents.tex), its LaTeX source: Pollis compiles it in Help > Documentation > Package Vignettes.
 
 ## License
 
