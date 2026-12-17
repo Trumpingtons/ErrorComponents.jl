@@ -1,5 +1,5 @@
-# The vignette of ErrorComponents.jl, written by Pollis (Compose > New Methods > Package and Publish) and shown in
-# Help > Documentation > Vignettes once the package is installed.
+# The vignette of ErrorComponents.jl, written by Pollis (Package and Publish, on the page of an article method) and shown in
+# Help > Documentation > Package Vignettes once the package is installed.
 
 article = "https://doi.org/10.1016/S0304-4076(00)00089-0"
 author = "Antonio Saragga Seabra"
@@ -12,4 +12,4 @@ repository = "https://github.com/Trumpingtons/ErrorComponents.jl"
 source = "ErrorComponents.tex"
 title = "WALHUS, AMEMIYA, Swamy-Arora and nested error components"
 topic = "Panel Econometrics"
-version = "0.2.0"
+version = "0.2.1"
